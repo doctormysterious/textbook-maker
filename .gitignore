@@ -1,0 +1,25 @@
+# Skill evaluation and test data
+evals/
+*.eval.md
+
+# Sensitive data
+*.key
+*.pem
+credentials.json
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.bak
+*~

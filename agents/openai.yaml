@@ -1,0 +1,4 @@
+interface:
+  display_name: "textbook-maker"
+  short_description: "从学习目标生成实操教材：聚焦核心、易上手、可练习"
+  default_prompt: "帮我为这个学习目标生成一份实操教材，按 textbook-maker 的 7 步流程执行。"
